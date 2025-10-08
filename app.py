@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 from flask import Flask
-from flask_cors import CORS   # import CORS
-from config import app
-import routes  
+from flask_cors import CORS
+from config import app  
+import routes 
+import models 
 
 # Enable CORS for all routes
 CORS(app)

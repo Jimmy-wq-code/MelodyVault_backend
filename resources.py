@@ -168,7 +168,17 @@ class PlaylistSongAdd(Resource):
         db.session.add(ps)
         db.session.commit()
 
-        return {"message": "Song added to playlist","playlist_song": { "id": playlist_song.id, "song": song.to_dict(), "note": playlist_song.note, "added_date": playlist_song.added_date.isoformat(), "likes": playlist_song.likes}}, 201
+        return {
+            "message": "Song added to playlist",
+            "playlist_song": {
+                "id": ps.id,
+                "song": song.to_dict(),
+                "note": ps.note,
+                "added_date": ps.added_date.isoformat(),
+                "likes": ps.likes
+            }
+        }, 201
+
 
 class PlaylistSongRemove(Resource):
     def delete(self, playlist_id, song_id):
