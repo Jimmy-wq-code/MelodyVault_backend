@@ -19,8 +19,9 @@ psycopg2-binary==2.9.9
 pytz==2024.2
 setuptools==70.3.0
 six==1.17.0
-SQLAlchemy==2.0.29
+SQLAlchemy>=2.0.34
 sqlalchemy-serializer==1.4.22
 typing_extensions==4.15.0
 tzdata==2025.2
 Werkzeug==3.1.3
+
